@@ -26,11 +26,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenContact }) => {
       value: "B.Tech CSE — AI & ML",
       sub: "2023 – 2027",
     },
-    { label: "Current Role", value: "AI & ML Intern", sub: "Azentra Global" },
+    { label: "Current Role", value: "AI & ML Intern / Backend Dev", sub: "Azentra Global" },
     {
       label: "Past Experience",
       value: "Junior Developer",
-      sub: "Hyperready Technologies LLP",
+      sub: "Hyperready Technology",
     },
   ];
 
@@ -60,9 +60,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenContact }) => {
             id="hero-description"
             className="text-base sm:text-lg text-zinc-400 mt-5 leading-relaxed font-normal"
           >
-            B.Tech CSE student specializing in Artificial Intelligence & Machine
-            Learning, building full-stack applications and intelligent software
-            using modern web and AI technologies.
+            B.Tech Computer Science student (AI & ML) building AI-powered
+            applications and backend systems with Python, FastAPI, Node.js and
+            REST APIs. Hands-on experience with ML/DL models, LLM-based applications,
+            and scalable database architectures.
           </p>
 
           {/* Action Buttons */}

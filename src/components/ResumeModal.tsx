@@ -127,7 +127,11 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
         </div>
 
         {/* Scrollable Printable ATS Resume View */}
-        <div className="overflow-y-auto p-6 sm:p-10 space-y-8 bg-[#0c0c0e] text-zinc-300 text-sm font-sans selection:bg-blue-600/30">
+        {/* Scrollable Printable ATS Resume View */}
+        <div
+          id="ats-resume-printable"
+          className="overflow-y-auto p-6 sm:p-10 space-y-8 bg-[#0c0c0e] text-zinc-300 text-sm font-sans selection:bg-blue-600/30"
+        >
           {/* Header */}
           <div className="border-b border-zinc-800 pb-6 text-center space-y-1.5">
             <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white uppercase">
@@ -137,6 +141,8 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
               {PERSONAL_INFO.title}
             </p>
             <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-zinc-400 font-mono pt-1">
+              <span>{PERSONAL_INFO.phone}</span>
+              <span>•</span>
               <span>{PERSONAL_INFO.email}</span>
               <span>•</span>
               <a
@@ -161,43 +167,14 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
             </div>
           </div>
 
-          {/* Education */}
-          <div className="space-y-3">
+          {/* Professional Summary */}
+          <div className="space-y-2">
             <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-500 font-bold border-b border-zinc-800 pb-1">
-              Education
+              Professional Summary
             </h2>
-            <div className="space-y-2">
-              <div className="flex justify-between items-baseline">
-                <span className="font-semibold text-zinc-200">
-                  Joy University
-                </span>
-                <span className="text-xs font-mono text-zinc-400">
-                  2023 – 2027
-                </span>
-              </div>
-              <p className="text-xs text-zinc-400">
-                B.Tech Computer Science and Engineering — Artificial
-                Intelligence &amp; Machine Learning
-              </p>
-              <p className="text-xs font-mono text-emerald-400">
-                Cumulative GPA: 9.45 / 10.0
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
-              <div className="text-zinc-400">
-                <span className="text-zinc-300 font-medium">
-                  Narayana Junior College:
-                </span>{" "}
-                Intermediate (MPC) • 96.1%
-              </div>
-              <div className="text-zinc-400">
-                <span className="text-zinc-300 font-medium">
-                  Narayana School:
-                </span>{" "}
-                SSC • GPA: 10 / 10
-              </div>
-            </div>
+            <p className="text-xs text-zinc-300 leading-relaxed">
+              {PERSONAL_INFO.summary}
+            </p>
           </div>
 
           {/* Technical Skills */}
@@ -222,14 +199,14 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
             </div>
           </div>
 
-          {/* Experience */}
+          {/* Professional Experience */}
           <div className="space-y-4">
             <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-500 font-bold border-b border-zinc-800 pb-1">
-              Work Experience
+              Professional Experience
             </h2>
             {EXPERIENCES.map((exp, idx) => (
               <div key={idx} className="space-y-1.5">
-                <div className="flex justify-between items-baseline">
+                <div className="flex justify-between items-baseline flex-wrap gap-1">
                   <span className="font-semibold text-zinc-200">
                     {exp.company} —{" "}
                     <span className="text-blue-400 font-normal">
@@ -237,7 +214,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
                     </span>
                   </span>
                   <span className="text-xs font-mono text-zinc-400">
-                    {exp.period}
+                    {exp.location} | {exp.period}
                   </span>
                 </div>
                 <ul className="list-disc list-inside space-y-1 text-xs text-zinc-400">
@@ -249,14 +226,14 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
             ))}
           </div>
 
-          {/* Featured Projects */}
+          {/* Projects */}
           <div className="space-y-4">
             <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-500 font-bold border-b border-zinc-800 pb-1">
-              Selected Projects
+              Projects
             </h2>
-            {FLAGSHIP_PROJECTS.map((proj) => (
+            {FLAGSHIP_PROJECTS.slice(0, 3).map((proj) => (
               <div key={proj.id} className="space-y-1">
-                <div className="flex justify-between items-baseline">
+                <div className="flex justify-between items-baseline flex-wrap gap-1">
                   <span className="font-semibold text-zinc-200">
                     {proj.title}{" "}
                     <span className="text-xs font-mono text-zinc-400 font-normal">
@@ -264,7 +241,6 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
                     </span>
                   </span>
                 </div>
-                <p className="text-xs text-zinc-400">{proj.tagline}</p>
                 <ul className="list-disc list-inside text-xs text-zinc-400 space-y-0.5">
                   {proj.features.slice(0, 2).map((feat, fIdx) => (
                     <li key={fIdx}>{feat}</li>
@@ -274,33 +250,50 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
             ))}
           </div>
 
+          {/* Education */}
+          <div className="space-y-3">
+            <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-500 font-bold border-b border-zinc-800 pb-1">
+              Education
+            </h2>
+            <div className="space-y-2">
+              <div className="flex justify-between items-baseline flex-wrap gap-1">
+                <span className="font-semibold text-zinc-200">
+                  Joy University
+                </span>
+                <span className="text-xs font-mono text-zinc-400">
+                  2023 – 2027
+                </span>
+              </div>
+              <p className="text-xs text-zinc-400">
+                B.Tech, Computer Science Engineering (AI &amp; ML)
+              </p>
+              <p className="text-xs font-mono text-emerald-400">
+                CGPA: 9.45 / 10
+              </p>
+            </div>
+          </div>
+
           {/* Leadership */}
           <div className="space-y-2">
             <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-500 font-bold border-b border-zinc-800 pb-1">
-              Leadership Experience
+              Leadership
             </h2>
             <div className="text-xs text-zinc-400 space-y-1">
-              <div className="flex justify-between items-baseline">
+              <div className="flex justify-between items-baseline flex-wrap gap-1">
                 <span className="font-semibold text-zinc-200">
-                  Vice Chairperson —{" "}
+                  Vice Chairperson, ACM Student Chapter –{" "}
                   <span className="text-blue-400 font-normal">
-                    ACM Student Chapter, Joy University
+                    Joy University
                   </span>
                 </span>
                 <span className="text-xs font-mono text-zinc-400">
-                  April 2025 – May 2026
+                  Apr 2025 – May 2026
                 </span>
               </div>
               <ul className="list-disc list-inside space-y-1 text-xs text-zinc-400">
                 <li>
-                  Organized and coordinated Ideathons, Hackathons, Technical
-                  Quizzes, Coding Events, and technical programs in
-                  collaboration with student teams and faculty.
-                </li>
-                <li>
-                  Managed participant coordination, registrations, event
-                  logistics, and on-ground execution while leading student
-                  engagement in technical activities.
+                  Organized hackathons, ideathons and technical events with
+                  student teams and faculty to promote technical learning.
                 </li>
               </ul>
             </div>

@@ -23,19 +23,19 @@ export const AboutSection: React.FC = () => {
           {/* Narrative Content */}
           <div className="md:col-span-8 space-y-5 text-zinc-400 text-base leading-relaxed font-normal">
             <p>
-              I am a Computer Science undergraduate specializing in <strong className="text-zinc-200 font-medium">Artificial Intelligence &amp; Machine Learning</strong> at Joy University (CGPA 9.45/10). My work centers on the intersection of scalable full-stack engineering and practical machine learning systems.
+              I am a Computer Science undergraduate specializing in <strong className="text-zinc-200 font-medium">Artificial Intelligence &amp; Machine Learning</strong> at Joy University (CGPA 9.45/10). My focus is on building AI-powered applications and robust backend systems with Python, FastAPI, Node.js, and REST APIs.
             </p>
 
             <p>
-              On the full-stack side, I build responsive, production-ready web applications using <strong className="text-zinc-200 font-medium">React, TypeScript, Node.js, and Express</strong>, backed by relational and NoSQL databases including <strong className="text-zinc-200 font-medium">PostgreSQL and MongoDB</strong>. I focus on clean API boundaries, secure authentication, and resilient data storage.
+              On the backend and system side, I engineer secure RESTful APIs with <strong className="text-zinc-200 font-medium">FastAPI, Node.js, Express.js, and JWT authentication</strong>, designing relational and document schemas across <strong className="text-zinc-200 font-medium">MySQL, MongoDB, PostgreSQL, SQL Server</strong>.
             </p>
 
             <p>
-              On the machine learning side, I develop predictive, generative, and computer vision applications using <strong className="text-zinc-200 font-medium">Python, PyTorch, Scikit-learn, TensorFlow, and OpenCV</strong>. My projects include local-first AI recording studios (AI Podcast Studio), research-grade 3D brain MRI reconstruction pipelines, containerized polyglot execution sandboxes (CodeLook), and real-time computer vision engines.
+              On the AI/ML side, I have hands-on experience developing machine learning and deep learning models, LLM-based systems, and computer vision pipelines using <strong className="text-zinc-200 font-medium">PyTorch, TensorFlow, Scikit-learn, and OpenCV</strong>. My key projects include enterprise campus management platforms (Smart Campus Management System), full-stack career intelligence platforms (CareerOS AI), and volumetric medical imaging systems (3D Brain MRI Reconstruction).
             </p>
 
             <p>
-              I prioritize maintainable codebases, containerized microservices, and software that solves real functional requirements rather than surface-level demonstrations.
+              I prioritize clean architectures, maintainable codebases, and production-oriented software that solves real-world challenges.
             </p>
           </div>
 

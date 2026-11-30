@@ -2,22 +2,22 @@ import { Project, Experience, SkillCategory, Education, Leadership, Certificatio
 
 export const PERSONAL_INFO = {
   name: 'Uppara Vinod',
-  title: 'AI/ML Engineer & Full Stack Developer',
-  headline: 'Building intelligent software by combining AI/ML with modern full-stack engineering.',
-  summary: 'AI & ML engineering student (CGPA: 9.45) with hands-on experience in Machine Learning, React-based frontend development, and Flask backend deployment. Skilled in regression modeling, data preprocessing, and scalable web application development. Strong foundation in Data Structures and Algorithms.',
+  title: 'AI/ML Engineer & Backend Developer',
+  headline: 'Building AI-powered applications and backend systems with Python, FastAPI, Node.js and REST APIs.',
+  summary: 'B.Tech Computer Science student (AI & ML) building AI-powered applications and backend systems with Python, FastAPI, Node.js and REST APIs. Hands-on experience with machine learning and deep learning models, LLM-based applications, relational and document databases, and full-stack integration.',
   email: 'upparavinod7@gmail.com',
   phone: '+91 7680841759',
   github: 'https://github.com/upparavinod7',
   linkedin: 'https://www.linkedin.com/in/uppara-vinod-2259b728b/',
   location: 'Pattikonda, Andhra Pradesh, India',
-  availability: 'Open to AI/ML & Full Stack Engineering Roles',
+  availability: 'Open to AI/ML & Backend / Full Stack Roles',
   stats: {
     cgpa: '9.45 / 10',
     degree: 'B.Tech CSE — AI & ML',
     educationPeriod: '2023 – 2027',
     institution: 'Joy University',
     leadership: 'Vice Chairperson — ACM Student Chapter',
-    internships: '2 Industry Internships'
+    internships: '4 Professional Roles'
   }
 };
 
@@ -25,25 +25,25 @@ export const RECRUITER_SNAPSHOT = [
   {
     label: 'Academic Standing',
     value: '9.45 / 10 CGPA',
-    detail: 'B.Tech CSE in Artificial Intelligence & Machine Learning at Joy University',
+    detail: 'B.Tech CSE in Artificial Intelligence & Machine Learning at Joy University (2023 – 2027)',
     category: 'Academics'
   },
   {
     label: 'Core Focus',
-    value: 'AI/ML + Full Stack',
-    detail: 'Combining deep learning, computer vision & LLMs with robust backends & UIs',
+    value: 'AI/ML + Backend',
+    detail: 'AI-powered apps, LLM applications, and scalable REST APIs with Python, FastAPI, and Node.js',
     category: 'Specialization'
   },
   {
-    label: 'Practical Experience',
-    value: '2 Industry Internships',
-    detail: 'Hyperready (Junior Developer Intern), Unified Mentor (Machine Learning Intern)',
+    label: 'Industry Experience',
+    value: '4 Professional Roles',
+    detail: 'Azentra Global, Pan Tech E-Learning, Hyperready Technology, Unified Mentor',
     category: 'Experience'
   },
   {
     label: 'Tech Leadership',
     value: 'ACM Vice Chairperson',
-    detail: 'Conducted ML workshops, organized technical events, and guided peer developers',
+    detail: 'Organized hackathons, ideathons and technical events with student teams and faculty',
     category: 'Leadership'
   }
 ];
@@ -58,6 +58,125 @@ export const ENGINEERING_PIPELINE = [
 ];
 
 export const FLAGSHIP_PROJECTS: Project[] = [
+  {
+    id: 'smart-campus-management',
+    title: 'Smart Campus Management System',
+    subtitle: 'Campus Management Platform with AI Integration & Fingerprint Attendance',
+    tagline: 'Comprehensive campus management platform with Node.js REST APIs, MySQL (mysql2), MongoDB, JWT authentication, fingerprint attendance, and Python/FastAPI AI services.',
+    category: 'flagship',
+    tags: ['Backend', 'AI / ML', 'Node.js', 'FastAPI', 'MySQL', 'mysql2', 'MongoDB', 'JWT'],
+    primaryTech: ['Node.js', 'Express.js', 'MySQL', 'mysql2', 'MongoDB', 'JWT', 'Python', 'FastAPI'],
+    allTech: ['Node.js', 'Express.js', 'MySQL', 'mysql2', 'MongoDB', 'JWT Authentication', 'Python', 'FastAPI', 'REST APIs', 'Biometric / Fingerprint Integration', 'Microservices'],
+    problem: 'Educational institutions require unified platforms to coordinate student, faculty, department, and classroom operations while integrating biometric attendance hardware and AI-powered services.',
+    solution: 'Built REST APIs with JWT authentication for student, faculty, department, classroom and attendance management on a MySQL schema (using mysql2), with MongoDB for secondary document and event data, and designed the fingerprint-based attendance integration architecture connected to a Python/FastAPI AI service.',
+    architecture: {
+      steps: [
+        { label: 'Client / Admin Web', sub: 'REST Requests & JWT Guard', type: 'frontend' },
+        { label: 'Express API Gateway', sub: 'Auth, Department & Student Routes', type: 'backend' },
+        { label: 'Database Access Layer', sub: 'mysql2 Pool & MongoDB Client', type: 'data' },
+        { label: 'Fingerprint Hardware', sub: 'Biometric Attendance Bridge', type: 'infra' },
+        { label: 'Python / FastAPI AI', sub: 'Predictive & Academic Service', type: 'ai' },
+        { label: 'Real-Time Insights', sub: 'Attendance & Academic Insights', type: 'output' }
+      ],
+      summary: 'Multi-service architecture orchestrating Node.js/Express REST APIs with JWT authentication, dual-database storage (MySQL via mysql2 connection pool + MongoDB), and inter-service communication with a Python/FastAPI AI engine.'
+    },
+    features: [
+      'Built REST APIs with JWT authentication for student, faculty, department, classroom and attendance management on a MySQL schema, with MongoDB for secondary document and event data',
+      'Designed the fingerprint-based attendance integration architecture and connected a Python/FastAPI AI service',
+      'Engineered multi-role authentication and authorization with JWT securing student, faculty, and administrator endpoints',
+      'Structured dual-database data layer using mysql2 connection pools for relational MySQL entities and MongoDB document collections',
+      'Developed modular service controllers for comprehensive course, semester, and faculty scheduling workflows'
+    ],
+    engineeringHighlights: [
+      'Designed hybrid database architecture utilizing MySQL with mysql2 connection pooling for relational integrity and MongoDB for document/event data.',
+      'Implemented robust JWT authentication middlewares protecting sensitive administrative, academic, and attendance routes.',
+      'Constructed asynchronous service integration connecting the Node.js backend with an isolated Python/FastAPI AI microservice.'
+    ],
+    githubUrl: 'https://github.com/upparavinod7/smart_campus_backend',
+    demoAvailable: true,
+    featuredOrder: 1,
+    badge: 'Tier S Flagship',
+    liveUrl:'https://main.d6ohnhk9dtmb3.amplifyapp.com/'
+  },
+  {
+    id: 'careeros-ai',
+    title: 'CareerOS AI',
+    subtitle: 'Intelligent Career Operating System',
+    tagline: 'Full-stack platform for AI-assisted job discovery, resume analysis, job-fit scoring, skill-gap analysis, career roadmaps and application tracking.',
+    category: 'flagship',
+    tags: ['Generative AI', 'Full Stack', 'Backend', 'AI / ML', 'LLM'],
+    primaryTech: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'LLM'],
+    allTech: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT Authentication', 'LLM APIs', 'Tailwind CSS', 'REST APIs', 'Protected Routes'],
+    problem: 'Job seekers struggle to identify missing qualifications from varied job listings and lack actionable, AI-driven guidance to bridge technical skill gaps.',
+    solution: 'Built a full-stack platform for AI-assisted job discovery, resume analysis, job-fit scoring, skill-gap analysis, career roadmaps and application tracking with JWT-authenticated REST APIs and AI-assisted skill matching.',
+    architecture: {
+      steps: [
+        { label: 'React Client', sub: 'Interactive Dashboard UI', type: 'frontend' },
+        { label: 'Express REST APIs', sub: 'Protected Routes & Filtering', type: 'backend' },
+        { label: 'JWT Auth Guard', sub: 'Token Verification & RBAC', type: 'backend' },
+        { label: 'MongoDB Collections', sub: 'Profiles, Jobs & Resumes', type: 'data' },
+        { label: 'LLM Intelligence', sub: 'Skill-Gap & Fit Scoring Engine', type: 'ai' },
+        { label: 'Career Roadmaps', sub: 'Milestone Tracking & Visuals', type: 'output' }
+      ],
+      summary: 'Full-stack platform integrating React, Node.js, Express, MongoDB with secure JWT authentication, protected routes, filtering, pagination, and an LLM engine for resume parsing and skill matching.'
+    },
+    features: [
+      'Built a full-stack platform for AI-assisted job discovery, resume analysis, job-fit scoring, skill-gap analysis, career roadmaps and application tracking',
+      'Implemented REST APIs with JWT authentication, protected routes, filtering, pagination and AI-assisted skill matching',
+      'Dynamic candidate fit-scoring algorithm comparing profile skills with target job requirements',
+      'Automated personalized learning roadmaps with step-by-step milestones to bridge identified competency gaps',
+      'Interactive application tracker with status pipelines, search filters, and profile management'
+    ],
+    engineeringHighlights: [
+      'Implemented RESTful endpoints with robust JWT authentication, role guards, parameter validation, and pagination.',
+      'Integrated LLM inference pipelines to extract structured skills from unstructured resume text with deterministic outputs.',
+      'Designed high-performance MongoDB schema indexing for fast job query filtering and skill matching.'
+    ],
+    githubUrl: 'https://github.com/upparavinod7/CareerOS-AI-fe',
+    demoAvailable: true,
+    featuredOrder: 2,
+    badge: 'Tier S Flagship',
+    liveUrl: 'https://career-os-ai-fe.vercel.app/login'
+  },
+  {
+    id: '3d-brain-generation',
+    title: '3D Brain MRI Reconstruction & Medical AI Platform',
+    subtitle: 'Medical AI & Volumetric Cortical Meshing',
+    tagline: 'Reconstructed 3D MRI from DICOM volumes using trilinear interpolation and residual 3D CNN refinement, with tissue segmentation and REST APIs.',
+    category: 'flagship',
+    tags: ['Medical AI', 'Computer Vision', 'PyTorch', '3D CNN', 'FastAPI', 'DICOM'],
+    primaryTech: ['Python', 'PyTorch', '3D CNN', 'FastAPI', 'DICOM'],
+    allTech: ['Python', 'PyTorch', '3D CNN', 'FastAPI', 'DICOM Processing', 'scikit-image', 'trimesh', 'Tissue Segmentation', 'Trilinear Interpolation', 'Docker'],
+    problem: 'Standard 2D clinical MRI scans require extensive manual slice inspection; reconstructing accurate anatomical 3D brain meshes without non-brain tissue artifacts demands rigorous segmentation and resolution refinement.',
+    solution: 'Reconstructed 3D MRI from DICOM volumes using trilinear interpolation and residual 3D CNN refinement, with tissue segmentation, evaluated results with PSNR, SSIM, MAE and MSE, and added 3D mesh generation, visualization, export and REST APIs.',
+    architecture: {
+      steps: [
+        { label: 'Raw DICOM Data', sub: 'Clinical Volume Ingestion', type: 'data' },
+        { label: 'Trilinear Resample', sub: 'Isotropic Volume Interpolation', type: 'data' },
+        { label: 'Residual 3D CNN', sub: 'Volume Refinement & Segmentation', type: 'ai' },
+        { label: 'Tissue Segments', sub: 'Cortical Masking', type: 'ai' },
+        { label: 'Mesh Generation', sub: 'Marching Cubes & Taubin', type: 'backend' },
+        { label: 'FastAPI Service', sub: 'Visualization & Export APIs', type: 'output' }
+      ],
+      summary: 'FastAPI medical imaging backend performing DICOM volume loading, trilinear interpolation, residual 3D CNN volume refinement, tissue segmentation, metric benchmarking, and 3D mesh export.'
+    },
+    features: [
+      'Reconstructed 3D MRI from DICOM volumes using trilinear interpolation and residual 3D CNN refinement, with tissue segmentation',
+      'Evaluated results with PSNR, SSIM, MAE and MSE; added 3D mesh generation, visualization, export and REST APIs',
+      'True skull-stripped brain segmentation producing anatomical cortical surface meshes',
+      'Interactive 2D orthogonal slice viewer (axial, sagittal, coronal) alongside 3D surface rendering',
+      'FastAPI endpoints for asynchronous volume processing, model inference, and 3D mesh downloads'
+    ],
+    engineeringHighlights: [
+      'Trained and deployed a residual 3D CNN architecture for volumetric medical scan super-resolution refinement.',
+      'Evaluated reconstruction quality rigorously using clinical image benchmarks: PSNR, SSIM, MAE, and MSE.',
+      'Built decoupled FastAPI microservice containerized with Docker for seamless medical AI pipeline execution.'
+    ],
+    githubUrl: 'https://github.com/upparavinod7/3d-Brain-Generation',
+    demoAvailable: false,
+    featuredOrder: 3,
+    badge: 'Tier S Flagship'
+  },
   {
     id: 'ai-podcast',
     title: 'AI Podcast Studio',
@@ -94,46 +213,7 @@ export const FLAGSHIP_PROJECTS: Project[] = [
     ],
     githubUrl: 'https://github.com/upparavinod7/AI_Podcast',
     demoAvailable: false,
-    featuredOrder: 1,
-    badge: 'Tier S Flagship'
-  },
-  {
-    id: '3d-brain-generation',
-    title: '3D Brain MRI Reconstruction',
-    subtitle: 'Medical AI & Volumetric Cortical Meshing',
-    tagline: 'Research-grade platform for 3D brain surface reconstruction from real DICOM data using skull-stripped segmentation, Marching Cubes, and Taubin smoothing.',
-    category: 'flagship',
-    tags: ['Medical AI', 'Computer Vision', 'PyTorch', 'FastAPI', 'Next.js'],
-    primaryTech: ['Next.js 14', 'FastAPI', 'PyTorch', 'scikit-image', 'trimesh', 'Docker'],
-    allTech: ['Next.js 14', 'FastAPI', 'PyTorch 2.2', 'scikit-image', 'trimesh', 'PyVista', 'DICOM Processing', '3D Otsu', 'Marching Cubes', 'Taubin Smoothing', 'Docker'],
-    problem: 'Standard 2D clinical MRI scans require extensive manual inspection; reconstructing accurate anatomical 3D brain meshes without non-brain tissue artifacts demands rigorous skull-stripping and resolution normalization.',
-    solution: 'Developed an end-to-end medical AI platform that ingests clinical DICOM series, resamples anisotropic volumes to 1.0mm isotropic voxels, executes skull-stripped brain segmentation (3D Otsu + connected-component isolation), generates cortical meshes via Marching Cubes, and refines them with Taubin smoothing.',
-    architecture: {
-      steps: [
-        { label: 'Raw DICOM Data', sub: 'Sequential MRI Scans', type: 'data' },
-        { label: 'Isotropic Resample', sub: 'Volume Normalization', type: 'data' },
-        { label: 'Skull Stripping', sub: '3D Otsu & Isolation', type: 'ai' },
-        { label: 'Marching Cubes', sub: 'Voxel-to-Mesh Extraction', type: 'ai' },
-        { label: 'Taubin Smoothing', sub: 'Feature-Preserving Mesh', type: 'backend' },
-        { label: 'Next.js 3D Viewer', sub: 'Orthogonal Slices & Reports', type: 'output' }
-      ],
-      summary: 'FastAPI medical imaging backend performing anisotropic resampling, Otsu thresholding, connected-component isolation, Marching Cubes mesh extraction, and interactive 3D WebGL rendering.'
-    },
-    features: [
-      'True skull-stripped brain segmentation (3D Otsu + connected-component isolation) producing cortical surface meshes rather than raw rectangular slabs',
-      'Anisotropic to isotropic resampling normalizing variable slice spacings (e.g. 6mm) to uniform 1.0mm voxels',
-      'Taubin mesh smoothing preserving anatomical convolutions without volume loss or shrinkage artifacts',
-      'Interactive 2D orthogonal slice viewer (axial, sagittal, coronal) alongside 3D surface rendering',
-      'Clinical PDF report generation containing volumetric measurements and anatomical slice snapshots'
-    ],
-    engineeringHighlights: [
-      'Engineered an anisotropic-to-isotropic volumetric resampler in Python with scikit-image ensuring anatomically proportional meshes.',
-      'Implemented Taubin non-shrinking mesh smoothing algorithm to eliminate voxel stepping while maintaining anatomical cortical boundaries.',
-      'Built a decoupled FastAPI microservice and Next.js 14 interface containerized with Docker.'
-    ],
-    githubUrl: 'https://github.com/upparavinod7/3d-Brain-Generation',
-    demoAvailable: false,
-    featuredOrder: 2,
+    featuredOrder: 4,
     badge: 'Tier S Flagship'
   },
   {
@@ -171,46 +251,7 @@ export const FLAGSHIP_PROJECTS: Project[] = [
     ],
     githubUrl: 'https://github.com/upparavinod7/codelook',
     demoAvailable: false,
-    featuredOrder: 3,
-    badge: 'Tier S Flagship'
-  },
-  {
-    id: 'careeros-ai',
-    title: 'CareerOS AI',
-    subtitle: 'AI-Powered Career Intelligence Platform',
-    tagline: 'Career intelligence platform with real-time job matching, automated skill-gap analysis, and personalized roadmaps.',
-    category: 'flagship',
-    tags: ['Generative AI', 'Full Stack', 'Backend', 'AI / ML'],
-    primaryTech: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'OpenAI APIs'],
-    allTech: ['React', 'TypeScript', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT Authentication', 'OpenAI APIs', 'Tailwind CSS', 'Recharts'],
-    problem: 'Job seekers struggle to identify missing qualifications from diverse job listings and lack actionable, structured roadmaps to upskill for their target roles.',
-    solution: 'Designed and built an end-to-end full-stack SaaS platform featuring JWT authentication, automated skill-gap analysis, fit-scoring engines, and AI-generated personalized learning roadmaps.',
-    architecture: {
-      steps: [
-        { label: 'React Client', sub: 'TypeScript & Tailwind UI', type: 'frontend' },
-        { label: 'Express REST APIs', sub: 'Modular Service Routers', type: 'backend' },
-        { label: 'JWT Security', sub: 'Token Auth & Role Guard', type: 'backend' },
-        { label: 'MongoDB Schema', sub: 'User Profiles & Analytics', type: 'data' },
-        { label: 'AI Intelligence', sub: 'Skill Engine & Roadmaps', type: 'ai' },
-        { label: 'Interactive Dash', sub: 'Fit Scores & Milestones', type: 'output' }
-      ],
-      summary: 'Modular MERN architecture integrating secure JWT authentication, structured MongoDB collections, and an LLM recommendation layer for personalized career analytics.'
-    },
-    features: [
-      'Intelligent job matching and candidate fit-scoring algorithm comparing profile skills with job descriptions',
-      'AI skill-gap detection identifying missing competencies and actionable steps to bridge them',
-      'Automated personalized career roadmaps generated with step-by-step learning milestones',
-      'Secure authentication with JWT, password hashing, and protected route middlewares',
-      'Interactive career analytics dashboard with Recharts visualizations and application status tracking'
-    ],
-    engineeringHighlights: [
-      'Separated business logic into modular service layers across Express REST APIs for high maintainability.',
-      'Designed relational-like Mongoose schemas with indexed fields for quick query performance on job and skill models.',
-      'Engineered structured LLM prompt pipelines returning deterministic JSON for frontend dashboard rendering.'
-    ],
-    githubUrl: 'https://github.com/upparavinod7/CareerOS-AI-fe',
-    demoAvailable: false,
-    featuredOrder: 4,
+    featuredOrder: 5,
     badge: 'Tier S Flagship'
   },
   {
@@ -249,7 +290,7 @@ export const FLAGSHIP_PROJECTS: Project[] = [
     ],
     githubUrl: 'https://github.com/upparavinod7/Smart-Music-Player',
     demoAvailable: false,
-    featuredOrder: 5,
+    featuredOrder: 6,
     badge: 'Tier S Flagship'
   }
 ];
@@ -495,62 +536,57 @@ export const ALL_PROJECTS: Project[] = [
 export const EXPERIENCES: Experience[] = [
   {
     company: 'Azentra Global',
-    role: 'AI & ML Intern',
-    period: 'Sept 2026 – Present',
-    location: 'Nagercoil',
-    type: 'Artificial Intelligence & Machine Learning',
-    description: 'Currently working as an AI & ML Intern, gaining hands-on industry experience in artificial intelligence and machine learning.',
+    role: 'AI & ML Intern / Backend Developer',
+    period: 'Sep 2026 – Present',
+    location: 'Nagercoil, India',
+    type: 'AI / ML & Backend Development',
+    description: 'Building Node.js and Express.js REST APIs for the Smart Campus Management System with JWT authentication and integrating a Python/FastAPI AI service.',
     highlights: [
-      'Gaining hands-on industry experience in artificial intelligence and machine learning applications.'
+      'Build Node.js and Express.js REST APIs for the Smart Campus Management System (student, faculty, department and academic management) with JWT authentication.',
+      'Design MySQL and MongoDB schemas using mysql2, test and debug APIs, and integrate a Python/FastAPI AI service.'
     ],
-    technologies: ['Python', 'Machine Learning', 'Artificial Intelligence'],
-    badge: 'Current Position'
+    technologies: ['Node.js', 'Express.js', 'MySQL', 'mysql2', 'MongoDB', 'JWT', 'Python', 'FastAPI', 'REST APIs'],
+    badge: 'Current Role'
   },
   {
-    company: 'Pantechelearning',
+    company: 'Pan Tech E-Learning',
     role: 'Machine Learning Intern',
-    period: 'July 2026 – Sept 2026',
+    period: 'Jul 2026 – Sep 2026',
     location: 'Remote',
     type: 'Machine Learning',
-    description: 'Developed practical machine learning models and pipelines using Python and data science libraries.',
+    description: 'Applied Python data preprocessing, feature engineering, and model evaluation across machine learning algorithms.',
     highlights: [
-      'Worked on practical machine learning models using Python and industry-standard data science libraries.',
-      'Performed data preprocessing and prepared datasets for machine learning workflows.',
-      'Applied machine learning techniques to solve practical data science problems.'
+      'Applied Python data preprocessing and feature engineering, then trained, evaluated and compared Decision Tree, Random Forest and Linear Regression models.'
     ],
-    technologies: ['Python', 'Machine Learning', 'Data Preprocessing', 'Data Science'],
+    technologies: ['Python', 'Machine Learning', 'Feature Engineering', 'Decision Tree', 'Random Forest', 'Linear Regression', 'Scikit-learn', 'Pandas'],
     badge: 'Internship'
   },
   {
     company: 'Hyperready Technology',
     role: 'Junior Developer',
     period: 'Jan 2026 – Apr 2026',
-    location: 'Coimbatore',
+    location: 'Coimbatore, India',
     type: 'Full Stack Web Development',
-    description: 'Engineered responsive web applications and backend services with React.js, TypeScript, and Node.js.',
+    description: 'Developed responsive interfaces with React, JavaScript and Tailwind CSS and built Node.js REST APIs backed by SQL databases.',
     highlights: [
-      'Developed and maintained responsive web applications using React.js, TypeScript, and Tailwind CSS, focusing on frontend performance and user experience.',
-      'Designed and optimized relational database schemas and SQL queries using PostgreSQL and Microsoft SQL Server for efficient data storage and retrieval.',
-      'Built and integrated backend RESTful APIs and server-side functionality using Node.js and SQL.',
-      'Contributed to end-to-end development workflows by implementing scalable features, troubleshooting technical issues, and maintaining clean code architecture.'
+      'Developed responsive interfaces with React, JavaScript and Tailwind CSS and built Node.js REST APIs backed by SQL databases.',
+      'Implemented end-to-end features integrating frontend and backend and debugged application issues.'
     ],
-    technologies: ['React.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'PostgreSQL', 'Microsoft SQL Server', 'SQL', 'RESTful APIs'],
-    badge: 'Internship'
+    technologies: ['React', 'JavaScript', 'Tailwind CSS', 'Node.js', 'REST APIs', 'SQL'],
+    badge: 'Experience'
   },
   {
     company: 'Unified Mentor',
     role: 'Machine Learning Intern',
-    period: 'Aug 2025 – Sept 2025',
+    period: 'Aug 2025 – Sep 2025',
     location: 'Remote',
     type: 'Machine Learning',
     description: 'Built regression and classification ML models and deployed interactive web prediction applications.',
     highlights: [
-      'Built and deployed Mobile and Vehicle Price Prediction models using Random Forest and regression techniques.',
-      'Applied data preprocessing, feature engineering, and model tuning to improve machine learning model performance.',
-      'Developed a Flask-based web application for real-time predictions with an interactive user interface.',
-      'Worked with Python, Pandas, NumPy, Scikit-learn, Flask, and GitHub to implement end-to-end machine learning solutions.'
+      'Built vehicle and mobile price prediction models using regression algorithms and Random Forest, with data preprocessing and model evaluation.',
+      'Developed a Flask application serving real-time predictions from the trained models.'
     ],
-    technologies: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Random Forest', 'Regression', 'Flask', 'Feature Engineering', 'GitHub'],
+    technologies: ['Python', 'Machine Learning', 'Regression', 'Random Forest', 'Flask', 'Data Preprocessing', 'Scikit-learn', 'Pandas'],
     badge: 'Internship'
   }
 ];
@@ -558,42 +594,86 @@ export const EXPERIENCES: Experience[] = [
 export const MINIMAL_SKILLS = [
   {
     category: 'Programming',
-    skills: ['Python', 'Java', 'C++', 'SQL']
+    skills: ['Python', 'Java', 'C++', 'JavaScript', 'SQL']
   },
   {
-    category: 'Frontend',
-    skills: ['React', 'HTML', 'CSS', 'Bootstrap', 'JavaScript', 'Tailwind CSS']
+    category: 'AI & ML',
+    skills: ['Machine Learning', 'Deep Learning', 'Supervised Learning', 'PyTorch', 'TensorFlow', 'Scikit-learn', 'OpenCV']
+  },
+  {
+    category: 'Generative AI',
+    skills: ['LLM Applications', 'LLM API Integration', 'AI Assistants', 'Prompt Engineering']
   },
   {
     category: 'Backend',
-    skills: ['Flask', 'Node.js', 'Express', 'REST APIs']
+    skills: ['FastAPI', 'Flask', 'Node.js', 'Express.js', 'REST APIs', 'JWT']
   },
   {
-    category: 'Machine Learning',
-    skills: ['Regression', 'Classification', 'Feature Engineering', 'Pandas', 'NumPy', 'Scikit-learn']
+    category: 'Databases',
+    skills: ['MySQL', 'mysql2', 'MongoDB', 'PostgreSQL', 'SQL Server']
   },
   {
-    category: 'Deep Learning',
-    skills: ['CNN', 'RNN', 'RAG Models', 'OpenCV', 'TensorFlow', 'PyTorch']
-  },
-  {
-    category: 'Tools & Environments',
-    skills: ['Git', 'GitHub', 'VS Code', 'IntelliJ IDEA', 'PyCharm', 'Jupyter', 'Eclipse', 'Docker']
-  },
-  {
-    category: 'Operating Systems',
-    skills: ['Windows', 'macOS', 'Linux-Ubuntu']
+    category: 'Tools',
+    skills: ['Git', 'GitHub', 'Postman', 'Linux']
   }
 ];
 
 export const OTHER_PROJECTS_LIST = [
   {
+    id: 'smart-campus-management',
+    name: 'Smart Campus Management System',
+    description: 'Node.js & Express REST APIs with MySQL (mysql2) & MongoDB, JWT authentication, fingerprint attendance, and Python/FastAPI AI integration.',
+    tech: ['Node.js', 'Express.js', 'MySQL', 'mysql2', 'MongoDB', 'JWT', 'Python', 'FastAPI'],
+    category: 'Full Stack',
+    github: 'https://github.com/upparavinod7/smart_campus_backend'
+  },
+  {
+    id: 'careeros-ai',
+    name: 'CareerOS AI',
+    description: 'Full-stack platform for AI-assisted job discovery, resume analysis, job-fit scoring, skill-gap analysis, and career roadmaps.',
+    tech: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'LLM'],
+    category: 'AI / ML',
+    github: 'https://github.com/upparavinod7/CareerOS-AI-fe'
+  },
+  {
+    id: '3d-brain-generation',
+    name: '3D Brain MRI Reconstruction & Medical AI Platform',
+    description: 'Reconstructed 3D MRI from DICOM volumes using trilinear interpolation and residual 3D CNN refinement with tissue segmentation.',
+    tech: ['Python', 'PyTorch', '3D CNN', 'FastAPI', 'DICOM'],
+    category: 'AI / ML',
+    github: 'https://github.com/upparavinod7/3d-Brain-Generation'
+  },
+  {
     id: 'vehicle-mobile-price-prediction',
     name: 'Vehicle & Mobile Price Prediction',
-    description: 'End-to-end regression and classification models estimating vehicle market valuations and device price tiers with Flask REST APIs.',
+    description: 'Vehicle resale and mobile price prediction models using regression and Random Forest, deployed via Flask REST APIs.',
     tech: ['Python', 'Scikit-learn', 'Flask', 'Pandas', 'NumPy'],
     category: 'AI / ML',
     github: 'https://github.com/upparavinod7/ML-Models'
+  },
+  {
+    id: 'ai-podcast',
+    name: 'AI Podcast Studio',
+    description: 'Local-first browser recording studio with scripted Ollama LLM co-host cues and neural Piper TTS voice synthesis.',
+    tech: ['React', 'Node.js', 'Express', 'FFmpeg', 'Ollama', 'Piper TTS'],
+    category: 'AI / ML',
+    github: 'https://github.com/upparavinod7/AI_Podcast'
+  },
+  {
+    id: 'codelook',
+    name: 'CodeLook',
+    description: 'Polyglot code execution platform running in secure Docker-isolated runtime containers.',
+    tech: ['React', 'FastAPI', 'Docker', 'Python', 'Node.js'],
+    category: 'Full Stack',
+    github: 'https://github.com/upparavinod7/codelook'
+  },
+  {
+    id: 'smart-music-player',
+    name: 'Smart Music Player',
+    description: 'Real-time webcam facial emotion recognition using OpenCV and deep CNNs with dynamic playlist curation.',
+    tech: ['Python', 'OpenCV', 'TensorFlow', 'CNN', 'Java'],
+    category: 'Computer Vision',
+    github: 'https://github.com/upparavinod7/Smart-Music-Player'
   },
   {
     id: 'wanderlust',
@@ -611,7 +691,6 @@ export const OTHER_PROJECTS_LIST = [
     category: 'AI / ML',
     github: 'https://github.com/upparavinod7/ML-Models'
   },
-  
   {
     id: 'movie-finder',
     name: 'Movie Finder',
@@ -640,75 +719,73 @@ export const OTHER_PROJECTS_LIST = [
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    name: 'Programming Languages',
+    name: 'Programming',
     iconName: 'Code',
     description: 'Core programming languages across systems, backend, frontend, and data engineering.',
     skills: [
-      { name: 'Python', level: 'Advanced', context: 'Core language for ML, scripting & backend APIs' },
-      { name: 'Java', level: 'Proficient', context: 'OOP principles, data structures, application logic' },
-      { name: 'C++', level: 'Proficient', context: 'Algorithms, memory concepts, competitive programming' },
-      { name: 'SQL', level: 'Advanced', context: 'Relational database query composition' },
-      { name: 'JavaScript', level: 'Advanced', context: 'Full-stack web applications & browser engineering' },
-      { name: 'TypeScript', level: 'Proficient', context: 'Type-safe web development' }
+      { name: 'Python', level: 'Advanced', context: 'Core language for ML, scripting, and backend microservices' },
+      { name: 'Java', level: 'Proficient', context: 'OOP principles, data structures, and algorithmic logic' },
+      { name: 'C++', level: 'Proficient', context: 'Algorithms, memory concepts, and competitive programming' },
+      { name: 'JavaScript', level: 'Advanced', context: 'Full-stack web applications & modern ES6+ development' },
+      { name: 'SQL', level: 'Advanced', context: 'Relational database schema modeling and complex queries' }
     ]
   },
   {
-    name: 'AI / Machine Learning',
+    name: 'AI & ML',
     iconName: 'Brain',
-    description: 'Machine learning algorithms, computer vision pipelines, neural networks, and AI integration.',
+    description: 'Supervised learning, deep neural networks, computer vision, and predictive modeling.',
     skills: [
-      { name: 'Scikit-learn', level: 'Advanced', context: 'Regression, classification & clustering pipelines' },
-      { name: 'Pandas & NumPy', level: 'Advanced', context: 'Data wrangling, matrix computation & EDA' },
-      { name: 'Computer Vision / OpenCV', level: 'Proficient', context: 'Face detection, image preprocessing, video streams' },
-      { name: 'TensorFlow & PyTorch', level: 'Proficient', context: 'Deep convolutional neural networks & modeling' },
-      { name: 'CNN & RNN', level: 'Proficient', context: 'Computer vision and sequential deep learning architectures' },
-      { name: 'RAG & LLM Integration', level: 'Proficient', context: 'Prompt orchestration, Ollama, & AI agent workflows' }
+      { name: 'Machine Learning', level: 'Advanced', context: 'Decision Trees, Random Forest, Linear Regression, Clustering' },
+      { name: 'Deep Learning', level: 'Proficient', context: 'CNNs, 3D CNNs, neural volume reconstruction, PyTorch' },
+      { name: 'Supervised Learning', level: 'Advanced', context: 'Regression, classification, feature engineering, and model evaluation' },
+      { name: 'PyTorch & TensorFlow', level: 'Proficient', context: 'Neural network training, volumetric refinement, and deep learning' },
+      { name: 'Scikit-learn', level: 'Advanced', context: 'Data preprocessing, model training, benchmarking, and metrics' },
+      { name: 'OpenCV', level: 'Proficient', context: 'Face detection, real-time video frames, image processing' }
     ]
   },
   {
-    name: 'Frontend Engineering',
-    iconName: 'Layout',
-    description: 'Modern, component-driven user interfaces with high performance and accessibility.',
+    name: 'Generative AI',
+    iconName: 'BrainCircuit',
+    description: 'LLM applications, API integrations, intelligent assistants, and prompt engineering.',
     skills: [
-      { name: 'React', level: 'Advanced', context: 'State management, custom hooks, component architecture' },
-      { name: 'JavaScript (ES6+)', level: 'Advanced', context: 'Async/await, DOM APIs, event loop, functional patterns' },
-      { name: 'Tailwind CSS', level: 'Advanced', context: 'Utility-first responsive layouts & design systems' },
-      { name: 'HTML5 & CSS3', level: 'Advanced', context: 'Semantic structure, animations & accessibility' },
-      { name: 'Bootstrap', level: 'Proficient', context: 'Grid systems & rapid prototype styling' }
+      { name: 'LLM Applications', level: 'Advanced', context: 'End-to-end AI career systems and intelligent tools' },
+      { name: 'LLM API Integration', level: 'Advanced', context: 'Structured prompt orchestration, OpenAI APIs, and local models' },
+      { name: 'AI Assistants', level: 'Proficient', context: 'Interactive AI co-hosts and intelligent career guidance' },
+      { name: 'Prompt Engineering', level: 'Advanced', context: 'Deterministic JSON extraction and system prompt design' }
     ]
   },
   {
-    name: 'Backend & APIs',
+    name: 'Backend',
     iconName: 'Server',
-    description: 'Scalable server-side architectures, RESTful API design, microservices, and authentication.',
+    description: 'Scalable server-side architectures, RESTful API design, microservices, and security.',
     skills: [
-      { name: 'Node.js & Express', level: 'Advanced', context: 'REST API routing, middleware, async workflows' },
-      { name: 'Flask', level: 'Proficient', context: 'Lightweight ML model serving endpoints' },
-      { name: 'FastAPI', level: 'Proficient', context: 'High-performance Python API microservices' },
-      { name: 'RESTful API Design', level: 'Advanced', context: 'Clean endpoint structure, status codes & validation' },
-      { name: 'JWT & Authentication', level: 'Proficient', context: 'Token authentication, password hashing, RBAC' }
+      { name: 'FastAPI', level: 'Advanced', context: 'High-performance Python API microservices and AI endpoints' },
+      { name: 'Flask', level: 'Proficient', context: 'Real-time machine learning prediction web servers' },
+      { name: 'Node.js', level: 'Advanced', context: 'Server-side runtime, async workflows, and backend services' },
+      { name: 'Express.js', level: 'Advanced', context: 'RESTful API routing, middleware architecture, and controller design' },
+      { name: 'REST APIs', level: 'Advanced', context: 'Clean endpoint structure, status codes, filtering, and pagination' },
+      { name: 'JWT', level: 'Advanced', context: 'Token authentication, protected routes, and role-based access' }
     ]
   },
   {
-    name: 'Databases & Storage',
+    name: 'Databases',
     iconName: 'Database',
-    description: 'Document and relational data modeling, query optimization, and schema design.',
+    description: 'Relational and document data modeling, schema design, and query optimization.',
     skills: [
-      { name: 'MongoDB & Mongoose', level: 'Advanced', context: 'NoSQL document schemas, aggregation & indexing' },
-      { name: 'SQL', level: 'Advanced', context: 'Relational data modeling, foreign keys, ACID queries' },
-      { name: 'MySQL', level: 'Proficient', context: 'Structured querying & relational table designs' }
+      { name: 'MySQL & mysql2', level: 'Advanced', context: 'Relational data modeling, foreign keys, and mysql2 connection pool queries' },
+      { name: 'MongoDB', level: 'Advanced', context: 'NoSQL document collections, aggregation, and event logging' },
+      { name: 'PostgreSQL', level: 'Proficient', context: 'Relational schema design and optimized query execution' },
+      { name: 'SQL Server', level: 'Proficient', context: 'Enterprise relational database querying and storage' }
     ]
   },
   {
-    name: 'Tools & DevOps',
+    name: 'Tools',
     iconName: 'Wrench',
-    description: 'Developer tooling, container sandboxing, version control, and IDEs.',
+    description: 'Developer tooling, version control, API testing, and runtime environments.',
     skills: [
-      { name: 'Git & GitHub', level: 'Advanced', context: 'Branch management, pull requests, collaboration' },
-      { name: 'Docker', level: 'Proficient', context: 'Containerized execution sandboxes & environments' },
-      { name: 'VS Code & PyCharm', level: 'Advanced', context: 'Primary development environments & debugging' },
-      { name: 'IntelliJ IDEA & Eclipse', level: 'Proficient', context: 'Java enterprise development' },
-      { name: 'Jupyter Notebook', level: 'Advanced', context: 'Interactive data science, EDA & ML experiments' }
+      { name: 'Git & GitHub', level: 'Advanced', context: 'Version control, repository management, and collaboration' },
+      { name: 'Postman', level: 'Advanced', context: 'API endpoint testing, debugging, and automation' },
+      { name: 'Linux', level: 'Proficient', context: 'Server environments, CLI workflows, and shell scripting' }
     ]
   }
 ];
@@ -716,33 +793,33 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 export const EDUCATION_DATA: Education = {
   institution: 'Joy University',
   degree: 'Bachelor of Technology (B.Tech)',
-  field: 'Computer Science & Engineering — Artificial Intelligence & Machine Learning',
+  field: 'Computer Science & Engineering (Artificial Intelligence & Machine Learning)',
   period: '2023 – 2027',
   cgpa: '9.45 / 10',
   highlights: [
-    'Outstanding academic record with an overall CGPA of 9.45 / 10.',
-    'Specialized in Artificial Intelligence, Machine Learning algorithms, and Computer Vision architectures.',
-    'Strong foundation in Data Structures & Algorithms, Operating Systems, and System Architecture.'
+    'Outstanding academic record with an overall CGPA of 9.45 / 10 at Joy University.',
+    'Specialized in Artificial Intelligence, Machine Learning models, and Backend Systems.',
+    'Hands-on expertise across Python, FastAPI, Node.js, REST APIs, and database engineering.'
   ],
   coursework: [
     'Data Structures & Algorithms (DSA)',
     'Database Management Systems (DBMS)',
     'Object-Oriented Programming (OOP)',
-    'Web Technologies & Full Stack Development',
-    'Operating Systems & System Architecture',
-    'Machine Learning & Pattern Recognition'
+    'Machine Learning & Pattern Recognition',
+    'Deep Learning & Computer Vision',
+    'Web Technologies & Backend Architectures'
   ]
 };
 
 export const LEADERSHIP_DATA: Leadership = {
   title: 'Vice Chairperson',
-  organization: 'ACM Student Chapter',
-  period: 'Joy University',
-  description: 'Conducted ML workshops, organized technical events, and guided peer developers within the student community.',
+  organization: 'ACM Student Chapter – Joy University',
+  period: 'Apr 2025 – May 2026',
+  description: 'Organized hackathons, ideathons and technical events with student teams and faculty to promote technical learning.',
   highlights: [
-    'Conducted Machine Learning workshops and organized technical events.',
-    'Mentored junior students and guided practical project development.',
-    'Promoted open-source participation and collaborative coding sessions.'
+    'Organized hackathons, ideathons and technical events with student teams and faculty to promote technical learning.',
+    'Managed participant coordination, registrations, event logistics, and on-ground execution for technical programs.',
+    'Promoted technical collaboration and led student engagement across computing activities.'
   ]
 };
 
@@ -771,10 +848,10 @@ export const CERTIFICATIONS_DATA: Certification[] = [
 ];
 
 export const GROWTH_JOURNEY = [
-  { step: '01', era: 'Frontend Foundations', focus: 'HTML, CSS, Bootstrap, JavaScript, React, Tailwind CSS', detail: 'Built responsive, accessible interfaces and mastered component-driven architectures.' },
-  { step: '02', era: 'Full-Stack Systems', focus: 'Node.js, Express, MongoDB, REST APIs, Git/GitHub', detail: 'Engineered secure backend services, CRUD web applications, and database schemas.' },
-  { step: '03', era: 'Machine Learning', focus: 'Python, Scikit-learn, Pandas, Regression, Classification', detail: 'Trained predictive models, performed rigorous EDA, and completed industry ML internships.' },
-  { step: '04', era: 'Computer Vision & Deep Learning', focus: 'OpenCV, TensorFlow, CNNs, 3D Brain MRI', detail: 'Built real-time webcam emotion classifiers and volumetric 3D medical imaging pipelines.' },
-  { step: '05', era: 'AI Products & Audio Engineering', focus: 'CodeLook Docker Sandboxes, AI Podcast Studio, CareerOS AI', detail: 'Combined polyglot execution engines, local Ollama audio studios, and career intelligence platforms.' },
-  { step: '06', era: 'AI/ML + Full-Stack Engineer', focus: 'Production Software with Intelligence Built-In', detail: 'Designing complete software solutions from raw data and ML models to robust backends and polished UIs.' }
+  { step: '01', era: 'Programming & Databases', focus: 'Python, Java, C++, JavaScript, SQL, MySQL, MongoDB, PostgreSQL', detail: 'Built strong foundations in data structures, relational schemas, document databases, and algorithms.' },
+  { step: '02', era: 'Backend & APIs', focus: 'FastAPI, Node.js, Express.js, REST APIs, JWT, mysql2', detail: 'Architected secure authentication, modular API routers, and microservice communication.' },
+  { step: '03', era: 'Machine Learning', focus: 'Supervised Learning, Decision Tree, Random Forest, Scikit-learn, Pandas', detail: 'Engineered predictive models, preprocessing pipelines, and evaluated models on real-world datasets.' },
+  { step: '04', era: 'Deep Learning & CV', focus: 'PyTorch, TensorFlow, 3D CNNs, OpenCV, DICOM volumes', detail: 'Built residual 3D CNN volumetric MRI refinement pipelines and computer vision applications.' },
+  { step: '05', era: 'Generative AI & LLMs', focus: 'LLM Applications, LLM API Integration, AI Assistants, Prompt Engineering', detail: 'Built full-stack platforms like CareerOS AI and local-first AI studios integrating LLMs.' },
+  { step: '06', era: 'AI/ML & Backend Systems', focus: 'Smart Campus Management, Medical AI, and Production Software', detail: 'Designing complete software solutions combining AI models with robust, secure backend architectures.' }
 ];

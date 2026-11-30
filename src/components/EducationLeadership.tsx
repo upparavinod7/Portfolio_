@@ -68,14 +68,13 @@ export const EducationLeadership: React.FC = () => {
               <div className="space-y-2">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h4 className="text-base font-semibold text-zinc-200">
-                    Vice Chairperson — ACM Student Chapter
+                    Vice Chairperson, ACM Student Chapter
                   </h4>
-                  <span className="text-xs font-mono text-zinc-400">April 2025 – May 2026</span>
+                  <span className="text-xs font-mono text-zinc-400">Apr 2025 – May 2026</span>
                 </div>
                 <p className="text-xs font-mono text-blue-400">Joy University</p>
                 <ul className="space-y-1.5 text-sm text-zinc-400 leading-relaxed font-normal list-disc list-inside marker:text-zinc-600">
-                  <li>Organized and coordinated Ideathons, Hackathons, Technical Quizzes, Coding Events, and technical programs in collaboration with student teams and faculty.</li>
-                  <li>Managed participant coordination, registrations, event logistics, and on-ground execution while leading student engagement in technical activities.</li>
+                  <li>Organized hackathons, ideathons and technical events with student teams and faculty to promote technical learning.</li>
                 </ul>
               </div>
             </div>

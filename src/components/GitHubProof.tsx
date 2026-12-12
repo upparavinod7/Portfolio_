@@ -13,12 +13,12 @@ import {
 export const GitHubProof: React.FC = () => {
   const verifiedRepos = [
     {
-      name: 'CodeLook',
-      desc: 'Polyglot code execution platform in isolated Docker containers with Monaco Editor and FastAPI.',
-      language: 'FastAPI / React / Docker',
+      name: 'Smart-Campus-Management',
+      desc: 'Campus management platform with Express REST APIs, mysql2 MySQL pooling, JWT auth, and Python/FastAPI AI integration.',
+      language: 'Node.js / Express / mysql2',
       langColor: 'bg-emerald-400',
-      type: 'Developer Tools & Systems',
-      url: 'https://github.com/upparavinod7/CodeLook'
+      type: 'Enterprise Backend & AI',
+      url: 'https://github.com/upparavinod7/smart_campus_backend'
     },
     {
       name: 'CareerOS-AI',

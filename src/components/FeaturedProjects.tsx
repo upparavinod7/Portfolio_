@@ -21,7 +21,7 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({ onSelectProj
             Selected Projects
           </h2>
           <p className="text-sm text-zinc-400 mt-2 max-w-xl leading-relaxed">
-            Featured engineering systems spanning polyglot containerized sandboxes, AI career platforms, medical volume reconstruction, and real-time computer vision.
+            Featured engineering systems spanning campus management with AI services, intelligent career platforms, and 3D medical volume reconstruction.
           </p>
         </div>
 

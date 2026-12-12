@@ -9,10 +9,12 @@ export const PERSONAL_INFO = {
   phone: '+91 7680841759',
   github: 'https://github.com/upparavinod7',
   linkedin: 'https://www.linkedin.com/in/uppara-vinod-2259b728b/',
-  location: 'Pattikonda, Andhra Pradesh, India',
-  availability: 'Open to AI/ML & Backend / Full Stack Roles',
+
+  location: 'Kurnool, Andhra Pradesh, India',
+  availability: 'Open to AI/ML & Full Stack Engineering Roles',
+
   stats: {
-    cgpa: '9.45 / 10',
+    cgpa: '9.41 / 10',
     degree: 'B.Tech CSE — AI & ML',
     educationPeriod: '2023 – 2027',
     institution: 'Joy University',
@@ -35,9 +37,11 @@ export const RECRUITER_SNAPSHOT = [
     category: 'Specialization'
   },
   {
+
     label: 'Industry Experience',
     value: '4 Professional Roles',
     detail: 'Azentra Global, Pan Tech E-Learning, Hyperready Technology, Unified Mentor',
+
     category: 'Experience'
   },
   {
@@ -795,7 +799,7 @@ export const EDUCATION_DATA: Education = {
   degree: 'Bachelor of Technology (B.Tech)',
   field: 'Computer Science & Engineering (Artificial Intelligence & Machine Learning)',
   period: '2023 – 2027',
-  cgpa: '9.45 / 10',
+  cgpa: '9.41 / 10',
   highlights: [
     'Outstanding academic record with an overall CGPA of 9.45 / 10 at Joy University.',
     'Specialized in Artificial Intelligence, Machine Learning models, and Backend Systems.',
